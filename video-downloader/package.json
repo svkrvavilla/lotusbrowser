@@ -1,0 +1,17 @@
+{
+  "name": "lotus-video-downloader",
+  "version": "1.0.0",
+  "description": "Luxury Private Batch Video Downloader with Isolated WireGuard Proxy Routing",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "keywords": [
+    "downloader",
+    "wireguard",
+    "yt-dlp",
+    "batch"
+  ],
+  "author": "Sai Vinay Kumar Reddy",
+  "license": "MIT"
+}

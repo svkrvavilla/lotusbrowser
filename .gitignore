@@ -1,0 +1,18 @@
+# macOS & OS artifacts
+.DS_Store
+**/.DS_Store
+*.log
+*.bak
+
+# Compiled binaries & app bundles
+Lotus Browser.app/
+LotusBrowser-Swift/LotusBrowser
+LotusBrowser-Swift/LotusBrowser_test
+LotusBrowser-Swift/LotusDownloader
+LotusBrowser-Swift/RegressionTests
+LotusDownloader-Swift/LotusDownloader
+
+# Node / Electron dependencies & build outputs
+node_modules/
+dist/
+.build/

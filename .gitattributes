@@ -1,0 +1,3 @@
+* text=auto
+*.sh text eol=lf linguist-vendored
+*.swift text eol=lf
